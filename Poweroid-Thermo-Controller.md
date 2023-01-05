@@ -20,9 +20,9 @@
 9. WiFi connection to web dashbord and properties adjustment (_optional/subscription_)
 
 ## Specifications
-> * Power supply: ~230V / +12—24V
-> * Commutated values: max. current - 10A;
-> * Relay: dry/wet-contact; NO/NC mode
-> * Commutation channels: 2 / 1(_MINI_)
-> * WiFi support: 2.5GHz
-> * Dimensions: DIN 4M / 2M (_MINI_); Boz d80xh50mm / d68xh50mm (_MINI_)
+> * _Power supply:_ ~230V / +12—24V
+> * _Commutated values:_ max. current - 10A;
+> * _Relay:_ dry/wet-contact; NO/NC mode
+> * _Commutation channels:_ 2 / 1(_MINI_)
+> * _WiFi support:_ 2.5GHz
+> * _Dimensions:_ DIN 4M / 2M (_MINI_); Boz d80xh50mm / d68xh50mm (_MINI_)
