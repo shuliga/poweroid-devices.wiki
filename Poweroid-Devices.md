@@ -1,3 +1,3 @@
-* # Pumping Station
-* # [Thermo Controller](https://github.com/shuliga/poweroid-devices/wiki/Poweroid-Thermo-Controller)
-* # Tensiometer
+* ### Pumping Station
+* ### [Thermo Controller](Poweroid-Thermo-Controller)
+* ### Tensiometer
