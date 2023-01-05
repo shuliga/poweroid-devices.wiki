@@ -1,0 +1,28 @@
+# Best for:
+* Natural gas/electrical boilers
+* Electrically heated floors
+* Electrical heaters
+* Air conditioners
+### Available in DIN and box-mount housing
+### Small-sized MINI version
+### ~230V and +(12—24)V power supply options
+
+# Features
+1. One precise temperature/humidity sensor, wired
+2. Two separate control channels (_one for MINI version_)
+3. Controls temperature in NORM and ECO ranges
+4. Operation mode control via LED button
+4. Anti-freeze threshold 
+5. Enable/Disable each channel
+6. Temperature compensation adjustment
+7. OpenTherm suport for boilers
+8. On-board display and properties adjustment control (_optional_)
+9. WiFi connection to web dashbord and properties adjustment (_optional/subscription_)
+
+## Specifications
+> * Power supply: ~230V / +12—24V
+> * Commutated values: max. current - 10A;
+> * Relay: dry/wet-contact; NO/NC mode
+> * Commutation channels: 2 / 1(_MINI_)
+> * WiFi support: 2.5GHz
+> * Dimensions: DIN 4M / 2M (_MINI_); Boz d80xh50mm / d68xh50mm (_MINI_)
