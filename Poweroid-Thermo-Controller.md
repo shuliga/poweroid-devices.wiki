@@ -3,11 +3,14 @@
 * Electrically heated floors
 * Electrical heaters
 * Air conditioners
+
 **Available in DIN and box-mount housing**
+
 **Small-sized MINI version**
+
 **~230V and +(12—24)V power supply options**
 
-# Features
+## Features
 1. One precise temperature/humidity sensor, wired
 2. Two separate control channels (_one for MINI version_)
 3. Controls temperature in NORM and ECO ranges
