@@ -1,11 +1,11 @@
-### Best For
+**Best For**
 * Natural gas/electrical boilers
 * Electrically heated floors
 * Electrical heaters
 * Air conditioners
-### Available in DIN and box-mount housing
-### Small-sized MINI version
-### ~230V and +(12—24)V power supply options
+**Available in DIN and box-mount housing**
+**Small-sized MINI version**
+**~230V and +(12—24)V power supply options**
 
 # Features
 1. One precise temperature/humidity sensor, wired
