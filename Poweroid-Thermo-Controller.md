@@ -28,4 +28,4 @@
 > * _Relay:_ dry/wet-contact; NO/NC mode
 > * _Commutation channels:_ 2 / 1(_MINI_)
 > * _WiFi support:_ 2.5GHz
-> * _Dimensions:_ DIN 4M / 2M (_MINI_); Boz d80xh50mm / d68xh50mm (_MINI_)
+> * _Dimensions:_ DIN 4M / 2M (_MINI_); Box d80xh50mm / d68xh50mm (_MINI_)
