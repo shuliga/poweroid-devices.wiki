@@ -8,7 +8,7 @@
 
 **Small-sized MINI version**
 
-**~230V and +(12—24)V power supply options**
+**~230V or DC(12—24)V power supply options**
 
 ## Features
 1. One precise temperature/humidity sensor, wired
